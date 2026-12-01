@@ -16,7 +16,7 @@
     { t: 'Curious about SabKi Sawari? 🚐', href: 'work/sabki-sawari/' },
     { t: 'Read the FeedKhata case study 📊', href: 'work/feed-khata/' },
     { t: 'Explore ZarLogic (AgriTech ERP) 🌾', href: 'work/zarlogic/' },
-    { t: 'Try my churn demo 🔮', href: 'https://telcochurnprediction-rphdf9uthz5k9pwdtai8y8.streamlit.app/', ext: true }
+    { t: 'See my churn predictor 🔮', href: 'work/churn-predictor/' }
   ];
   var SHOW = 5000, GAP = 5000;            // each message shows 5 s, then the bubble rests 5 s
   var idx = -1, timer = 0, paused = false;
