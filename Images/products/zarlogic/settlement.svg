@@ -16,7 +16,7 @@
   <path d="M32 17v12 M28 21l4-4 4 4" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="52" y="27" fill="#F8FAFC" font-size="14" font-weight="700" letter-spacing="-0.01em">ZarLogic</text>
   <text x="114" y="27" fill="#64748B" font-size="12">|</text>
-  <text x="124" y="27" fill="#94A3B8" font-size="12" font-weight="500">Labor End-of-Season Settlement Breakdown</text>
+  <text x="124" y="27" fill="#94A3B8" font-size="12" font-weight="500">Labour End-of-Season Settlement Breakdown</text>
 
   <!-- Status / Pill -->
   <rect x="670" y="12" width="90" height="22" rx="11" fill="#064E3B" stroke="#059669" stroke-width="1"/>
@@ -29,8 +29,8 @@
   <g transform="translate(24, 62)">
     
   <rect x="0" y="0" width="792" height="414" rx="8" fill="url(#cardGrad)" stroke="#334155" stroke-width="1"/>
-  <text x="20" y="32" fill="#F8FAFC" font-size="15" font-weight="600">Final Labor Settlement Breakdown · Season 2026</text>
-  <text x="20" y="52" fill="#94A3B8" font-size="12">Permanent Labor: Ghulam Ali Solangi · Field: Block A (North Canal) · Crop: Wheat</text>
+  <text x="20" y="32" fill="#F8FAFC" font-size="15" font-weight="600">Final Labour Settlement Breakdown · Season 2026</text>
+  <text x="20" y="52" fill="#94A3B8" font-size="12">Permanent Labour: Ghulam Ali Solangi · Field: Block A (North Canal) · Crop: Wheat</text>
 
   <g transform="translate(20, 72)" font-size="12">
     <!-- Component lines -->
@@ -47,7 +47,7 @@
     <text x="620" y="110" fill="#F87171" font-weight="700" font-family="monospace">− PKR 50,000</text>
 
     <rect x="0" y="132" width="752" height="34" rx="4" fill="#0F172A"/>
-    <text x="20" y="154" fill="#CBD5E1">4. Reconciled Out-of-Pocket Expenses Paid by Labor</text>
+    <text x="20" y="154" fill="#CBD5E1">4. Reconciled Out-of-Pocket Expenses Paid by Labour</text>
     <text x="620" y="154" fill="#34D399" font-weight="700" font-family="monospace">+ PKR 14,000</text>
 
     <!-- Total payout banner -->

@@ -16,12 +16,12 @@
   <path d="M32 17v12 M28 21l4-4 4 4" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="52" y="27" fill="#F8FAFC" font-size="14" font-weight="700" letter-spacing="-0.01em">ZarLogic</text>
   <text x="114" y="27" fill="#64748B" font-size="12">|</text>
-  <text x="124" y="27" fill="#94A3B8" font-size="12" font-weight="500">Harvest Logging & Whole-Harvest Sales</text>
+  <text x="124" y="27" fill="#94A3B8" font-size="12" font-weight="500">Harvest Logging &amp; Whole-Harvest Sales</text>
 
   <!-- Status / Pill -->
   <rect x="670" y="12" width="90" height="22" rx="11" fill="#064E3B" stroke="#059669" stroke-width="1"/>
   <circle cx="682" cy="23" r="3.5" fill="#10B981"/>
-  <text x="692" y="27" fill="#34D399" font-size="10.5" font-weight="600">Sales & Receipts</text>
+  <text x="692" y="27" fill="#34D399" font-size="10.5" font-weight="600">Sales &amp; Receipts</text>
   <rect x="770" y="12" width="50" height="22" rx="4" fill="#1E293B" stroke="#334155" stroke-width="1"/>
   <text x="795" y="27" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-weight="600">EN · سنڌي</text>
 
