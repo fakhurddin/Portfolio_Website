@@ -613,3 +613,18 @@ html { scroll-behavior: smooth; }
 .rd-photo--figure:focus-visible { outline: 2px solid var(--accent); outline-offset: 8px; border-radius: 14px; }
 /* the longer title wraps neatly instead of overflowing on the narrowest desktops */
 @media (min-width: 1025px) and (max-width: 1100px) { .lp-title { white-space: normal; text-wrap: balance; } }
+
+/* ---------- ABOUT: title and text sit in the middle, beside the character ---------- */
+.rd-about__text > h2 { margin-bottom: 0.25rem; }
+.rd-about__grid:has(.rd-photo--figure) { align-items: center; }
+@container (max-width: 520px) {
+  /* stacked: title first, then the character, then the text */
+  .rd-about__grid { gap: 0.75rem; }
+  .rd-about__text { display: contents; }
+  .rd-about__text > h2 { order: -2; margin-bottom: 0; }
+  .rd-about__visual { order: -1; }
+}
+/* keep the character where it was before the title moved into the text column */
+@container (min-width: 521px) {
+  .rd-about__visual:has(.rd-photo--figure) { margin-top: 1.75rem; }
+}
