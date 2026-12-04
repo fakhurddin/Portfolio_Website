@@ -563,3 +563,7 @@ p { margin: 0; }
 .cs-dias { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1rem; align-items: start; }
 .cs-dia img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--border); border-radius: 12px; cursor: zoom-in; }
 .cs-dia figcaption a { color: var(--accent); text-decoration: underline; }
+
+/* ---------- Blog: use the full page width ---------- */
+main.cs-main .cs-article.cs-article > *, main.cs-main .cs-article header > *, main.cs-main .bl-page > *, main.cs-main .bl-page header > * { max-width: none; }
+main.cs-main .bl-search { max-width: none; }
