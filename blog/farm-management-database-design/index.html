@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farm Management Database Design and 3NF | Fakhurddin J.</title>
+    <meta name="description" content="A simplified farm management database design: core tables, relationships, third normal form and calculating stock from movements in SQL." />
+    <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/blog/farm-management-database-design/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Farm Management Database Design and 3NF | Fakhurddin J." />
+    <meta property="og:description" content="A simplified farm management database design: core tables, relationships, third normal form and calculating stock from movements in SQL." />
+    <meta property="og:url" content="https://fakhurddin.github.io/Portfolio_Website/blog/farm-management-database-design/" />
+    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/farm-management-database-design.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Fakhurddin J." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/farm-management-database-design.jpg" />
+    <link rel="icon" href="../../favicon.ico?v=20261204b" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../Images/icons/favicon-32.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../Images/icons/favicon-16.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../Images/icons/icon-192.png?v=20261204b">
+    <link rel="apple-touch-icon" href="../../Images/icons/apple-touch-icon.png?v=20261204b">
+    <meta name="theme-color" content="#1C1917">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rv-on');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204g">
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Fakhurddin J." />
+    <link rel="alternate" type="application/rss+xml" title="Fakhurddin J. blog" href="https://fakhurddin.github.io/Portfolio_Website/blog/feed.xml" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Database design for farm management: tables and 3NF", "description": "A simplified farm management database design: core tables, relationships, third normal form and calculating stock from movements in SQL.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/farm-management-database-design/", "mainEntityOfPage": "https://fakhurddin.github.io/Portfolio_Website/blog/farm-management-database-design/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/blog/farm-management-database-design.jpg", "articleSection": "Database design", "inLanguage": "en", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}, "publisher": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://fakhurddin.github.io/Portfolio_Website/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/"}, {"@type": "ListItem", "position": 3, "name": "Database design for farm management: tables and 3NF", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/farm-management-database-design/"}]}</script>
+  </head>
+  <body>
+    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Database design</span><div class="cs-top__right"><button type="button" id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
+    <main class="cs-wrap cs-main">
+      <article class="cs-article">
+        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Database design · <time datetime="2026-12-04">4 Dec 2026</time> · 2 min read · Fakhurddin J.</span><h1>Database design for farm management: tables and 3NF</h1></header>
+        <div class="cs-answer"><strong>Short answer</strong><p>Make one table for each kind of thing, such as fields, workers and expenses. Save each fact once, and work out totals from the records.</p></div><h2>Which tables does a farm database need?</h2><p>This is a small example. The full ZarLogic design has 28 tables. I chose these names for this post.</p><div class="cs-table"><table><thead><tr><th>Table</th><th>One row is</th><th>Connected to</th></tr></thead><tbody><tr><td data-label="Table">field</td><td data-label="One row is">A piece of land</td><td data-label="Connected to">—</td></tr><tr><td data-label="Table">worker</td><td data-label="One row is">A person who works on the land</td><td data-label="Connected to">—</td></tr><tr><td data-label="Table">assignment</td><td data-label="One row is">A worker on a field from a date</td><td data-label="Connected to">field, worker</td></tr><tr><td data-label="Table">season_crop</td><td data-label="One row is">One crop on a field in a season</td><td data-label="Connected to">field</td></tr><tr><td data-label="Table">expense</td><td data-label="One row is">One cost and its share</td><td data-label="Connected to">season_crop</td></tr><tr><td data-label="Table">stock_movement</td><td data-label="One row is">One purchase, use or return</td><td data-label="Connected to">product, season_crop</td></tr><tr><td data-label="Table">harvest</td><td data-label="One row is">One weighed harvest</td><td data-label="Connected to">season_crop</td></tr><tr><td data-label="Table">sale</td><td data-label="One row is">The sale of one harvest</td><td data-label="Connected to">harvest</td></tr></tbody></table></div><h2>What is third normal form (3NF)?</h2><p>In simple words, each fact is saved in one place. The size of a field is saved in the field table, not copied into every expense.</p><p>The share on an expense is different. It records what was agreed for that cost, so it must stay as it was.</p><h2>How do you get the stock balance?</h2><p>Save purchases as positive numbers and use as negative numbers. Then add them:</p><pre><code>SELECT product_id,
+       SUM(quantity) AS balance
+FROM stock_movement
+GROUP BY product_id;</code></pre><h2>How can the database protect the data?</h2><ul><li>A foreign key stops an expense for a season that does not exist.</li><li>A check rule stops shares that do not add up to 100.</li><li>Old records stay. A new record fixes a mistake.</li></ul><h2>Common questions</h2><h3>Why not save the total stock?</h3><p>A saved total can become wrong. Adding the movements shows how you got the number.</p><h3>Is 3NF always needed?</h3><p>It is a good starting point. Some reports may later use saved copies to run faster.</p>
+      </article>
+      <section class="cs-section"><h2>Related reading</h2><div class="bl-list"><a class="bl-item" href="../paper-khata-to-database/" data-topic="Database design"><span class="bl-item__icon" aria-hidden="true"><i class="ri-database-2-line"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>Database design</b> · 2 min read</span><h3 class="bl-item__title">From paper khata to database design</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a><a class="bl-item" href="../srs-document-example/" data-topic="Requirements"><span class="bl-item__icon" aria-hidden="true"><i class="ri-file-list-3-line"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>Requirements</b> · 2 min read</span><h3 class="bl-item__title">SRS document example: a farm management system</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a></div></section>
+      <footer class="cs-foot">
+        <div class="cs-foot__btns"><a class="cs-btn cs-btn--p" href="../../work/zarlogic/">Read the ZarLogic case study</a><a class="cs-btn cs-btn--s" href="../../index.html#contact">Get in touch</a></div>
+        <a class="cs-next" href="../browser-testing-back-office-app/"><small>Next post</small><strong>Browser testing a back-office app: what to check first →</strong></a>
+      </footer>
+      <p class="cs-copy"><span>&copy; 2026 Fakhurddin J. &middot; All rights reserved.</span><span>Designed &amp; built by me</span></p>
+    </main>
+    <script src="../../Scripts/theme.js?v=20261204g"></script>
+  </body>
+</html>

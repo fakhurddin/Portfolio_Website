@@ -3,19 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Why my churn model flags customers at 27% · Fakhurddin J.</title>
+    <title>Churn Model Threshold: Why 27%, Not 50% | Fakhurddin J.</title>
     <meta name="description" content="Choosing a classification threshold for churn prediction: recall, precision, a held-out test set and honest probabilities." />
     <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="Why my churn model flags customers at 27%" />
+    <meta property="og:title" content="Churn Model Threshold: Why 27%, Not 50% | Fakhurddin J." />
     <meta property="og:description" content="Choosing a classification threshold for churn prediction: recall, precision, a held-out test set and honest probabilities." />
     <meta property="og:url" content="https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/" />
-    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/churn-model-threshold.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:site_name" content="Fakhurddin J." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/churn-model-threshold.jpg" />
     <link rel="icon" href="../../favicon.ico?v=20261204b" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="../../Images/icons/favicon-32.png?v=20261204b">
     <link rel="icon" type="image/png" sizes="16x16" href="../../Images/icons/favicon-16.png?v=20261204b">
@@ -27,31 +27,27 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
-    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204c">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why my churn model flags customers at 27%", "description": "Choosing a classification threshold for churn prediction: recall, precision, a held-out test set and honest probabilities.", "datePublished": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204g">
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Fakhurddin J." />
+    <link rel="alternate" type="application/rss+xml" title="Fakhurddin J. blog" href="https://fakhurddin.github.io/Portfolio_Website/blog/feed.xml" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why my churn model flags customers at 27%", "description": "Choosing a classification threshold for churn prediction: recall, precision, a held-out test set and honest probabilities.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/", "mainEntityOfPage": "https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/blog/churn-model-threshold.jpg", "articleSection": "Data science", "inLanguage": "en", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}, "publisher": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://fakhurddin.github.io/Portfolio_Website/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/"}, {"@type": "ListItem", "position": 3, "name": "Why my churn model flags customers at 27%", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/"}]}</script>
   </head>
   <body>
-    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Data science</span><div class="cs-top__right"><button id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
+    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Data science</span><div class="cs-top__right"><button type="button" id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
     <main class="cs-wrap cs-main">
       <article class="cs-article">
-        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Data science · <time datetime="2026-12-04">4 Dec 2026</time> · Fakhurddin J.</span><h1>Why my churn model flags customers at 27%</h1></header>
-        <p>My churn model gives each customer a chance of leaving. A team still needs a yes or no: contact this person or not. That line is the threshold, and 50% is not automatically the right one.</p>
-<p>The data is IBM’s Telco sample dataset, which describes a fictional company. After removing 11 rows with no billing history, 7,032 customers remained.</p>
-<h2>Accuracy can mislead</h2>
-<p>Only about 27% of customers in this data left. A model that says nobody will leave is right about 73% of the time and helps no one. What matters is how many leavers are caught (recall) and how many flags are correct (precision).</p>
-<h2>Choosing the line</h2>
-<p>I aimed to catch about 80% of leavers and chose the threshold from out-of-fold predictions on the training data. The 20% test set stayed untouched until the end. On those 1,407 unseen customers, the model caught 81% of leavers, and about half of its flags were correct. ROC-AUC was 0.84.</p>
-<h2>Is half wrong acceptable?</h2>
-<p>It depends on cost. If a retention offer costs far less than a lost customer, extra offers are a fair trade. A real company should set the line from its own two costs, using its own recent data.</p>
-<h2>Keeping probabilities meaningful</h2>
-<p>I did not use synthetic oversampling, so that a predicted 30% stays close to a real 30%. I also tested calibration and did not keep it, because it did not clearly help.</p>
+        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Data science · <time datetime="2026-12-04">4 Dec 2026</time> · 2 min read · Fakhurddin J.</span><h1>Why my churn model flags customers at 27%</h1></header>
+        <div class="cs-answer"><strong>Short answer</strong><p>My model flags a customer when the chance of leaving is 27% or more. This catches about 8 in 10 customers who leave. About half of the flags are wrong.</p></div><h2>What is churn?</h2><p>Churn means a customer stops using a service. The model gives each customer a chance of leaving, from 0% to 100%.</p><p>I used IBM’s Telco sample data. It describes a company that is not real. I used 7,032 records.</p><h2>What is a threshold?</h2><p>It is the line between “contact this customer” and “do not contact”. The line does not have to be 50%.</p><h2>Why is accuracy not enough?</h2><p>About 27% of customers in the data left. If a model says nobody will leave, it is still right about 73% of the time. But it does not help anyone.</p><h2>How did I choose 27%?</h2><p>My goal was to catch about 80% of leavers. I chose the line using only the training data. Then I tested it on 1,407 customers the model had not seen.</p><div class="cs-table"><table><thead><tr><th>Measure</th><th>Result</th><th>What it means</th></tr></thead><tbody><tr><td data-label="Measure">Recall</td><td data-label="Result">81%</td><td data-label="What it means">Share of leavers the model caught</td></tr><tr><td data-label="Measure">Precision</td><td data-label="Result">50%</td><td data-label="What it means">Share of flags that were correct</td></tr><tr><td data-label="Measure">ROC-AUC</td><td data-label="Result">0.84</td><td data-label="What it means">How well it ranks leavers above others</td></tr></tbody></table></div><h2>Is it fine that half the flags are wrong?</h2><p>It depends on cost. If an offer is cheap and losing a customer is expensive, it can be worth it. A real company should use its own costs and data.</p><h2>Common questions</h2><h3>Why did I not create extra fake data?</h3><p>Creating extra copies of rare cases can change the probabilities. I wanted a 30% result to stay close to a real 30%.</p><h3>Would 27% work for another company?</h3><p>Not always. Each company should choose its own line.</p>
       </article>
+      <section class="cs-section"><h2>Related reading</h2><div class="bl-list"><a class="bl-item" href="../demand-forecasting-small-business/" data-topic="Data science"><span class="bl-item__icon" aria-hidden="true"><i class="ri-bar-chart-box-line"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>Data science</b> · 2 min read</span><h3 class="bl-item__title">Demand forecasting for a small feed business</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a><a class="bl-item" href="../business-rules-vs-functional-requirements/" data-topic="Business analysis"><span class="bl-item__icon" aria-hidden="true"><i class="ri-flow-chart"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>Business analysis</b> · 2 min read</span><h3 class="bl-item__title">Business rules vs functional requirements, with examples</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a></div></section>
       <footer class="cs-foot">
         <div class="cs-foot__btns"><a class="cs-btn cs-btn--p" href="../../work/churn-predictor/">Read the Churn Predictor case study</a><a class="cs-btn cs-btn--s" href="../../index.html#contact">Get in touch</a></div>
-        <a class="cs-next" href="../stopping-double-bookings/"><small>Next post</small><strong>Stopping two people from taking the same seat →</strong></a>
+        <a class="cs-next" href="../demand-forecasting-small-business/"><small>Next post</small><strong>Demand forecasting for a small feed business →</strong></a>
       </footer>
       <p class="cs-copy"><span>&copy; 2026 Fakhurddin J. &middot; All rights reserved.</span><span>Designed &amp; built by me</span></p>
     </main>
-    <script src="../../Scripts/theme.js?v=20261204b"></script>
+    <script src="../../Scripts/theme.js?v=20261204g"></script>
   </body>
 </html>

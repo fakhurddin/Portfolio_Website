@@ -3,19 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Writing business rules for a feed-trading system · Fakhurddin J.</title>
+    <title>Writing Business Rules: A Real Example | Fakhurddin J.</title>
     <meta name="description" content="How business rules for stock, credit, approvals and corrections were set for FeedKhata, a feed-trading back-office system." />
     <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="Writing business rules for a feed-trading system" />
+    <meta property="og:title" content="Writing Business Rules: A Real Example | Fakhurddin J." />
     <meta property="og:description" content="How business rules for stock, credit, approvals and corrections were set for FeedKhata, a feed-trading back-office system." />
     <meta property="og:url" content="https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/" />
-    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/writing-business-rules.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:site_name" content="Fakhurddin J." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/writing-business-rules.jpg" />
     <link rel="icon" href="../../favicon.ico?v=20261204b" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="../../Images/icons/favicon-32.png?v=20261204b">
     <link rel="icon" type="image/png" sizes="16x16" href="../../Images/icons/favicon-16.png?v=20261204b">
@@ -27,31 +27,27 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
-    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204c">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Writing business rules for a feed-trading system", "description": "How business rules for stock, credit, approvals and corrections were set for FeedKhata, a feed-trading back-office system.", "datePublished": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204g">
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Fakhurddin J." />
+    <link rel="alternate" type="application/rss+xml" title="Fakhurddin J. blog" href="https://fakhurddin.github.io/Portfolio_Website/blog/feed.xml" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Writing business rules for a feed-trading system", "description": "How business rules for stock, credit, approvals and corrections were set for FeedKhata, a feed-trading back-office system.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/", "mainEntityOfPage": "https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/blog/writing-business-rules.jpg", "articleSection": "Business analysis", "inLanguage": "en", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}, "publisher": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://fakhurddin.github.io/Portfolio_Website/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/"}, {"@type": "ListItem", "position": 3, "name": "Writing business rules for a feed-trading system", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/"}]}</script>
   </head>
   <body>
-    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Business analysis</span><div class="cs-top__right"><button id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
+    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Business analysis</span><div class="cs-top__right"><button type="button" id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
     <main class="cs-wrap cs-main">
       <article class="cs-article">
-        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Business analysis · <time datetime="2026-12-04">4 Dec 2026</time> · Fakhurddin J.</span><h1>Writing business rules for a feed-trading system</h1></header>
-        <p>A feed trader keeps bags in several warehouses, sells on credit and gets paid later. Stock, sales, payments and approvals have to match every day. Before building FeedKhata, I studied how the business buys, stores and sells feed, and where stock and money get out of sync.</p>
-<h2>Start from what goes wrong</h2>
-<p>Each rule answers a real way the records can break. Stock promised to one customer could be sold to another. Receipts and supplier payments were tracked apart from sales. The owner had no single, current view of the business.</p>
-<h2>Write each rule so it can be tested</h2>
-<p>“Stock should be accurate” is a wish, not a rule. These are rules, because each one can be checked on screen:</p>
-<ul><li>Confirming an invoice reserves its bags.</li><li>A goods receipt adds stock only after approval.</li><li>Returns and stock adjustments need the owner’s approval, and the reason is saved.</li><li>A finished invoice, receipt or stock move is never edited. A new, approved document corrects it.</li><li>Balances are calculated from the documents, never typed in.</li></ul>
-<h2>Turn rules into workflows</h2>
-<p>Next, each document was planned from draft to approved. That shows who acts at each step, what changes in stock or money, and what happens when there is a mistake.</p>
-<h2>Check the result</h2>
-<p>The main flows were tested with automated browser tests before daily use. We also compared the time manual entry used to take with the same work in the app: it saves staff 10–15 hours a week.</p>
+        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Business analysis · <time datetime="2026-12-04">4 Dec 2026</time> · 2 min read · Fakhurddin J.</span><h1>Writing business rules for a feed-trading system</h1></header>
+        <div class="cs-answer"><strong>Short answer</strong><p>Write one rule for each problem that can happen. Make each rule clear enough to test. FeedKhata, my feed trading system, is built on rules like these.</p></div><h2>What was the problem?</h2><p>A feed trader keeps bags in many warehouses. Customers often buy on credit and pay later. Stock and money must match every day.</p><p>Before building FeedKhata, I studied how the business buys, stores and sells feed.</p><h2>Where do the rules come from?</h2><p>Look for things that can go wrong:</p><ul><li>The same stock can be promised to two customers.</li><li>Payments are written down separately from sales.</li><li>The owner cannot see the full picture in one place.</li></ul><h2>What does a clear rule look like?</h2><p>“Stock should be correct” is only a wish. You cannot test it. These rules can be tested:</p><ul><li>When an invoice is confirmed, its bags are reserved.</li><li>New stock is added only after the owner approves it.</li><li>Returns and stock changes need approval, and the reason is saved.</li><li>A finished document is never edited. A new approved document fixes the mistake.</li><li>Balances are worked out from the documents. Nobody types them in.</li></ul><h2>What happens next?</h2><p>Plan the steps for each document, from draft to approved. Write who does each step and what changes after it. Then test the main steps. I tested the main flows with automated browser tests before daily use.</p><h2>Did it help?</h2><p>Yes. We compared the time for manual entry with the time in the app. The app saves staff 10–15 hours every week.</p><h2>Common questions</h2><h3>How long should a business rule be?</h3><p>One sentence is best. If you need “and” many times, split it.</p><h3>Who approves the rules?</h3><p>The person who owns the process should agree to them before the system is built.</p>
       </article>
+      <section class="cs-section"><h2>Related reading</h2><div class="bl-list"><a class="bl-item" href="../business-rules-vs-functional-requirements/" data-topic="Business analysis"><span class="bl-item__icon" aria-hidden="true"><i class="ri-flow-chart"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>Business analysis</b> · 2 min read</span><h3 class="bl-item__title">Business rules vs functional requirements, with examples</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a><a class="bl-item" href="../browser-testing-back-office-app/" data-topic="Software testing"><span class="bl-item__icon" aria-hidden="true"><i class="ri-test-tube-line"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>Software testing</b> · 2 min read</span><h3 class="bl-item__title">Browser testing a back-office app: what to check first</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a></div></section>
       <footer class="cs-foot">
         <div class="cs-foot__btns"><a class="cs-btn cs-btn--p" href="../../work/feed-khata/">Read the FeedKhata case study</a><a class="cs-btn cs-btn--s" href="../../index.html#contact">Get in touch</a></div>
-        <a class="cs-next" href="../paper-khata-to-database/"><small>Next post</small><strong>From paper khata to database design →</strong></a>
+        <a class="cs-next" href="../farm-management-database-design/"><small>Next post</small><strong>Database design for farm management: tables and 3NF →</strong></a>
       </footer>
       <p class="cs-copy"><span>&copy; 2026 Fakhurddin J. &middot; All rights reserved.</span><span>Designed &amp; built by me</span></p>
     </main>
-    <script src="../../Scripts/theme.js?v=20261204b"></script>
+    <script src="../../Scripts/theme.js?v=20261204g"></script>
   </body>
 </html>

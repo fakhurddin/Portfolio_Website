@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Testing Checklist for Back-Office Apps | Fakhurddin J.</title>
+    <meta name="description" content="How to choose and write browser tests for a back-office web app, starting from business rules for stock, approvals and balances." />
+    <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/blog/browser-testing-back-office-app/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Browser Testing Checklist for Back-Office Apps | Fakhurddin J." />
+    <meta property="og:description" content="How to choose and write browser tests for a back-office web app, starting from business rules for stock, approvals and balances." />
+    <meta property="og:url" content="https://fakhurddin.github.io/Portfolio_Website/blog/browser-testing-back-office-app/" />
+    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/browser-testing-back-office-app.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Fakhurddin J." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/blog/browser-testing-back-office-app.jpg" />
+    <link rel="icon" href="../../favicon.ico?v=20261204b" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../Images/icons/favicon-32.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../Images/icons/favicon-16.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../Images/icons/icon-192.png?v=20261204b">
+    <link rel="apple-touch-icon" href="../../Images/icons/apple-touch-icon.png?v=20261204b">
+    <meta name="theme-color" content="#1C1917">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rv-on');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204g">
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Fakhurddin J." />
+    <link rel="alternate" type="application/rss+xml" title="Fakhurddin J. blog" href="https://fakhurddin.github.io/Portfolio_Website/blog/feed.xml" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Browser testing a back-office app: what to check first", "description": "How to choose and write browser tests for a back-office web app, starting from business rules for stock, approvals and balances.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/browser-testing-back-office-app/", "mainEntityOfPage": "https://fakhurddin.github.io/Portfolio_Website/blog/browser-testing-back-office-app/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/blog/browser-testing-back-office-app.jpg", "articleSection": "Software testing", "inLanguage": "en", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}, "publisher": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://fakhurddin.github.io/Portfolio_Website/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/"}, {"@type": "ListItem", "position": 3, "name": "Browser testing a back-office app: what to check first", "item": "https://fakhurddin.github.io/Portfolio_Website/blog/browser-testing-back-office-app/"}]}</script>
+  </head>
+  <body>
+    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Software testing</span><div class="cs-top__right"><button type="button" id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
+    <main class="cs-wrap cs-main">
+      <article class="cs-article">
+        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Software testing · <time datetime="2026-12-04">4 Dec 2026</time> · 2 min read · Fakhurddin J.</span><h1>Browser testing a back-office app: what to check first</h1></header>
+        <div class="cs-answer"><strong>Short answer</strong><p>Test the steps where a mistake changes stock or money. Turn each business rule into a check, and also try wrong inputs.</p></div><h2>What is a browser test?</h2><p>It is a script that uses the app in a web browser like a person does. It clicks, types and checks the result.</p><p>I tested the main flows of FeedKhata this way before daily use. The examples below show how I would choose checks from its rules.</p><h2>What should you test first?</h2><ul><li>Receiving goods.</li><li>Selling goods.</li><li>Recording payments.</li><li>Approving changes.</li></ul><h2>How do rules become tests?</h2><div class="cs-table"><table><thead><tr><th>Rule</th><th>What to do</th><th>What should happen</th></tr></thead><tbody><tr><td data-label="Rule">New stock needs approval.</td><td data-label="What to do">Save a goods receipt.</td><td data-label="What should happen">Stock does not change before approval.</td></tr><tr><td data-label="Rule">An invoice reserves bags.</td><td data-label="What to do">Confirm an invoice.</td><td data-label="What should happen">Available stock goes down.</td></tr><tr><td data-label="Rule">A return needs a reason.</td><td data-label="What to do">Send a return with no reason.</td><td data-label="What should happen">The app does not accept it.</td></tr><tr><td data-label="Rule">A finished document is not edited.</td><td data-label="What to do">Open a finished invoice.</td><td data-label="What should happen">There is no way to edit it.</td></tr></tbody></table></div><h2>What wrong inputs should you try?</h2><ul><li>Sell more bags than you have.</li><li>Leave a required box empty.</li><li>Click the save button twice.</li></ul><h2>How do you keep tests reliable?</h2><ul><li>Each test makes its own data.</li><li>Check what the user can see.</li><li>Test one thing at a time.</li><li>Run the tests after every change.</li></ul><h2>Common questions</h2><h3>Do browser tests replace manual testing?</h3><p>No. They repeat known checks. A real person can find confusing screens and new problems.</p><h3>Should every screen have a browser test?</h3><p>Not at first. Start with the steps that matter most.</p>
+      </article>
+      <section class="cs-section"><h2>Related reading</h2><div class="bl-list"><a class="bl-item" href="../writing-business-rules/" data-topic="Business analysis"><span class="bl-item__icon" aria-hidden="true"><i class="ri-flow-chart"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>Business analysis</b> · 2 min read</span><h3 class="bl-item__title">Writing business rules for a feed-trading system</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a><a class="bl-item" href="../stopping-double-bookings/" data-topic="System design"><span class="bl-item__icon" aria-hidden="true"><i class="ri-git-merge-line"></i></span><span class="bl-item__body"><span class="bl-item__meta"><b>System design</b> · 2 min read</span><h3 class="bl-item__title">Stopping two people from taking the same seat</h3></span><span class="bl-item__go" aria-hidden="true"><i class="ri-arrow-right-line"></i></span></a></div></section>
+      <footer class="cs-foot">
+        <div class="cs-foot__btns"><a class="cs-btn cs-btn--p" href="../../work/feed-khata/">Read the FeedKhata case study</a><a class="cs-btn cs-btn--s" href="../../index.html#contact">Get in touch</a></div>
+        <a class="cs-next" href="../paper-khata-to-database/"><small>Next post</small><strong>From paper khata to database design →</strong></a>
+      </footer>
+      <p class="cs-copy"><span>&copy; 2026 Fakhurddin J. &middot; All rights reserved.</span><span>Designed &amp; built by me</span></p>
+    </main>
+    <script src="../../Scripts/theme.js?v=20261204g"></script>
+  </body>
+</html>
