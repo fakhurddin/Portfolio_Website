@@ -25,7 +25,7 @@ module.exports = {
         button:  "8px",
       },
       fontFamily: {
-        sans: ["'DM Sans'", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+        sans: ["'Manrope'", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
         mono: ["'JetBrains Mono'", "monospace"],
       },
     },
