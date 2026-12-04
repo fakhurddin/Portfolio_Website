@@ -12,10 +12,10 @@
   var MESSAGES = [
     { t: 'Drop me a message ✉️', href: '#contact' },
     { t: 'Let’s build something 🚀', href: '#contact' },
-    { t: 'Psst… see my case studies 👇', href: '#products' },
+    { t: 'Psst… see my case studies 👇', href: '#work' },
     { t: 'Curious about SabKi Sawari? 🚐', href: 'work/sabki-sawari/' },
     { t: 'Read the FeedKhata case study 📊', href: 'work/feed-khata/' },
-    { t: 'Explore ZarLogic (AgriTech ERP) 🌾', href: 'work/zarlogic/' },
+    { t: 'Explore ZarLogic, farm management 🌾', href: 'work/zarlogic/' },
     { t: 'See my churn predictor 🔮', href: 'work/churn-predictor/' },
     { t: 'See my portfolio tracker 📈', href: 'work/portfolio-tracker/' }
   ];

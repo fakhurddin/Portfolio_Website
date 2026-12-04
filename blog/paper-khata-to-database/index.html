@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>From paper khata to database design · Fakhurddin J.</title>
+    <meta name="description" content="Turning informal farm records into a database design: ledgers, saved expense shares and calculated balances in ZarLogic." />
+    <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/blog/paper-khata-to-database/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="From paper khata to database design" />
+    <meta property="og:description" content="Turning informal farm records into a database design: ledgers, saved expense shares and calculated balances in ZarLogic." />
+    <meta property="og:url" content="https://fakhurddin.github.io/Portfolio_Website/blog/paper-khata-to-database/" />
+    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Fakhurddin J." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <link rel="icon" href="../../favicon.ico?v=20261204b" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../Images/icons/favicon-32.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../Images/icons/favicon-16.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../Images/icons/icon-192.png?v=20261204b">
+    <link rel="apple-touch-icon" href="../../Images/icons/apple-touch-icon.png?v=20261204b">
+    <meta name="theme-color" content="#1C1917">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rv-on');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204c">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "From paper khata to database design", "description": "Turning informal farm records into a database design: ledgers, saved expense shares and calculated balances in ZarLogic.", "datePublished": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/paper-khata-to-database/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+  </head>
+  <body>
+    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Database design</span><div class="cs-top__right"><button id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
+    <main class="cs-wrap cs-main">
+      <article class="cs-article">
+        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Database design · <time datetime="2026-12-04">4 Dec 2026</time> · Fakhurddin J.</span><h1>From paper khata to database design</h1></header>
+        <p>Many farms run on informal agreements and paper khata books. Field allocations, shared expenses, loans and harvest sales are easy to mix up by the end of a season. ZarLogic is my design for recording them properly. The app is still being built, so this post is about the design.</p>
+<h2>Record events, not totals</h2>
+<p>A khata page often shows a running total. In the design, each movement is its own entry: purchase, issue, consume or return. The stock balance is calculated from those entries, so there is no total to overwrite.</p>
+<h2>Save the agreement with the record</h2>
+<p>An expense may be shared 60:40 between owner and labour. The share is saved with that expense, so a later change in terms does not rewrite old records. Who paid the cash is stored separately from who is responsible for the cost.</p>
+<h2>Keep history</h2>
+<p>Fields stay the same while the people working them change. Labour assignments therefore carry dates, instead of replacing one name with another.</p>
+<h2>Correct, never erase</h2>
+<p>A finished entry is not edited. A reversal entry corrects it, and both stay visible.</p>
+<p>Together this gives a 28-table design in third normal form, written up in the requirements (SRS) and design (SDS) documents before the app.</p>
+      </article>
+      <footer class="cs-foot">
+        <div class="cs-foot__btns"><a class="cs-btn cs-btn--p" href="../../work/zarlogic/">Read the ZarLogic case study</a><a class="cs-btn cs-btn--s" href="../../index.html#contact">Get in touch</a></div>
+        <a class="cs-next" href="../churn-model-threshold/"><small>Next post</small><strong>Why my churn model flags customers at 27% →</strong></a>
+      </footer>
+      <p class="cs-copy"><span>&copy; 2026 Fakhurddin J. &middot; All rights reserved.</span><span>Designed &amp; built by me</span></p>
+    </main>
+    <script src="../../Scripts/theme.js?v=20261204b"></script>
+  </body>
+</html>

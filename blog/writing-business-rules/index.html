@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Writing business rules for a feed-trading system · Fakhurddin J.</title>
+    <meta name="description" content="How business rules for stock, credit, approvals and corrections were set for FeedKhata, a feed-trading back-office system." />
+    <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Writing business rules for a feed-trading system" />
+    <meta property="og:description" content="How business rules for stock, credit, approvals and corrections were set for FeedKhata, a feed-trading back-office system." />
+    <meta property="og:url" content="https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/" />
+    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Fakhurddin J." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <link rel="icon" href="../../favicon.ico?v=20261204b" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../Images/icons/favicon-32.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../Images/icons/favicon-16.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../Images/icons/icon-192.png?v=20261204b">
+    <link rel="apple-touch-icon" href="../../Images/icons/apple-touch-icon.png?v=20261204b">
+    <meta name="theme-color" content="#1C1917">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rv-on');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204c">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Writing business rules for a feed-trading system", "description": "How business rules for stock, credit, approvals and corrections were set for FeedKhata, a feed-trading back-office system.", "datePublished": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+  </head>
+  <body>
+    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Business analysis</span><div class="cs-top__right"><button id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
+    <main class="cs-wrap cs-main">
+      <article class="cs-article">
+        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Business analysis · <time datetime="2026-12-04">4 Dec 2026</time> · Fakhurddin J.</span><h1>Writing business rules for a feed-trading system</h1></header>
+        <p>A feed trader keeps bags in several warehouses, sells on credit and gets paid later. Stock, sales, payments and approvals have to match every day. Before building FeedKhata, I studied how the business buys, stores and sells feed, and where stock and money get out of sync.</p>
+<h2>Start from what goes wrong</h2>
+<p>Each rule answers a real way the records can break. Stock promised to one customer could be sold to another. Receipts and supplier payments were tracked apart from sales. The owner had no single, current view of the business.</p>
+<h2>Write each rule so it can be tested</h2>
+<p>“Stock should be accurate” is a wish, not a rule. These are rules, because each one can be checked on screen:</p>
+<ul><li>Confirming an invoice reserves its bags.</li><li>A goods receipt adds stock only after approval.</li><li>Returns and stock adjustments need the owner’s approval, and the reason is saved.</li><li>A finished invoice, receipt or stock move is never edited. A new, approved document corrects it.</li><li>Balances are calculated from the documents, never typed in.</li></ul>
+<h2>Turn rules into workflows</h2>
+<p>Next, each document was planned from draft to approved. That shows who acts at each step, what changes in stock or money, and what happens when there is a mistake.</p>
+<h2>Check the result</h2>
+<p>The main flows were tested with automated browser tests before daily use. We also compared the time manual entry used to take with the same work in the app: it saves staff 10–15 hours a week.</p>
+      </article>
+      <footer class="cs-foot">
+        <div class="cs-foot__btns"><a class="cs-btn cs-btn--p" href="../../work/feed-khata/">Read the FeedKhata case study</a><a class="cs-btn cs-btn--s" href="../../index.html#contact">Get in touch</a></div>
+        <a class="cs-next" href="../paper-khata-to-database/"><small>Next post</small><strong>From paper khata to database design →</strong></a>
+      </footer>
+      <p class="cs-copy"><span>&copy; 2026 Fakhurddin J. &middot; All rights reserved.</span><span>Designed &amp; built by me</span></p>
+    </main>
+    <script src="../../Scripts/theme.js?v=20261204b"></script>
+  </body>
+</html>

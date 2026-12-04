@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Why my churn model flags customers at 27% · Fakhurddin J.</title>
+    <meta name="description" content="Choosing a classification threshold for churn prediction: recall, precision, a held-out test set and honest probabilities." />
+    <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Why my churn model flags customers at 27%" />
+    <meta property="og:description" content="Choosing a classification threshold for churn prediction: recall, precision, a held-out test set and honest probabilities." />
+    <meta property="og:url" content="https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/" />
+    <meta property="og:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Fakhurddin J." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg" />
+    <link rel="icon" href="../../favicon.ico?v=20261204b" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../Images/icons/favicon-32.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../Images/icons/favicon-16.png?v=20261204b">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../Images/icons/icon-192.png?v=20261204b">
+    <link rel="apple-touch-icon" href="../../Images/icons/apple-touch-icon.png?v=20261204b">
+    <meta name="theme-color" content="#1C1917">
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rv-on');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+    <link rel="stylesheet" href="../../Styles/case-study.css?v=20261204c">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why my churn model flags customers at 27%", "description": "Choosing a classification threshold for churn prediction: recall, precision, a held-out test set and honest probabilities.", "datePublished": "2026-12-04", "url": "https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/", "image": "https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg", "author": {"@type": "Person", "name": "Fakhurddin J.", "url": "https://fakhurddin.github.io/Portfolio_Website/"}}</script>
+  </head>
+  <body>
+    <header class="cs-top"><div class="cs-wrap"><a class="cs-back" href="../"><i class="ri-arrow-left-line" aria-hidden="true"></i> Blog</a><span class="cs-top__name">Data science</span><div class="cs-top__right"><button id="themeToggle" class="cs-theme" aria-label="Switch to light mode" title="Switch to light mode"><i class="ri-sun-fill" id="themeIcon" aria-hidden="true"></i></button></div></div></header>
+    <main class="cs-wrap cs-main">
+      <article class="cs-article">
+        <header class="cs-hero__intro cs-article__head"><span class="cs-article__meta">Data science · <time datetime="2026-12-04">4 Dec 2026</time> · Fakhurddin J.</span><h1>Why my churn model flags customers at 27%</h1></header>
+        <p>My churn model gives each customer a chance of leaving. A team still needs a yes or no: contact this person or not. That line is the threshold, and 50% is not automatically the right one.</p>
+<p>The data is IBM’s Telco sample dataset, which describes a fictional company. After removing 11 rows with no billing history, 7,032 customers remained.</p>
+<h2>Accuracy can mislead</h2>
+<p>Only about 27% of customers in this data left. A model that says nobody will leave is right about 73% of the time and helps no one. What matters is how many leavers are caught (recall) and how many flags are correct (precision).</p>
+<h2>Choosing the line</h2>
+<p>I aimed to catch about 80% of leavers and chose the threshold from out-of-fold predictions on the training data. The 20% test set stayed untouched until the end. On those 1,407 unseen customers, the model caught 81% of leavers, and about half of its flags were correct. ROC-AUC was 0.84.</p>
+<h2>Is half wrong acceptable?</h2>
+<p>It depends on cost. If a retention offer costs far less than a lost customer, extra offers are a fair trade. A real company should set the line from its own two costs, using its own recent data.</p>
+<h2>Keeping probabilities meaningful</h2>
+<p>I did not use synthetic oversampling, so that a predicted 30% stays close to a real 30%. I also tested calibration and did not keep it, because it did not clearly help.</p>
+      </article>
+      <footer class="cs-foot">
+        <div class="cs-foot__btns"><a class="cs-btn cs-btn--p" href="../../work/churn-predictor/">Read the Churn Predictor case study</a><a class="cs-btn cs-btn--s" href="../../index.html#contact">Get in touch</a></div>
+        <a class="cs-next" href="../stopping-double-bookings/"><small>Next post</small><strong>Stopping two people from taking the same seat →</strong></a>
+      </footer>
+      <p class="cs-copy"><span>&copy; 2026 Fakhurddin J. &middot; All rights reserved.</span><span>Designed &amp; built by me</span></p>
+    </main>
+    <script src="../../Scripts/theme.js?v=20261204b"></script>
+  </body>
+</html>

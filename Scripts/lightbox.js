@@ -195,7 +195,7 @@
 
     targets.forEach(function (img) {
       img.setAttribute('role', 'button');
-      img.setAttribute('tabindex', '0');
+      img.setAttribute('tabindex', img.closest('[aria-hidden="true"]') || !img.alt ? '-1' : '0');
       img.setAttribute('aria-label', (img.alt || 'Screenshot') + ' — click to enlarge');
 
       function handleOpen(e) {

@@ -1,6 +1,6 @@
 (function () {
   const navLinks = document.querySelectorAll('.lp-nav__link');
-  const sections = document.querySelectorAll('#about, #products, #projects, #skills, #experience, #contact');
+  const sections = document.querySelectorAll('#about, #work, #skills, #experience, #blog, #contact');
   const rightPanel = document.querySelector('.right-panel');
 
   let lockId = '';

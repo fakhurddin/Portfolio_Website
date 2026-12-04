@@ -628,3 +628,25 @@ html { scroll-behavior: smooth; }
 @container (min-width: 521px) {
   .rd-about__visual:has(.rd-photo--figure) { margin-top: 1.75rem; }
 }
+
+/* Work sub-sections, coursework list and blog links */
+.rd-sub + .rd-sub { margin-top: 1.75rem; }
+.rd-sub__title { margin: 0 0 0.75rem; font-size: 0.875rem; font-weight: 700; color: var(--text-muted); }
+.rd-card__title h4 { margin: 0; font-size: 1rem; font-weight: 700; color: var(--text); }
+.rd-courses { margin-top: 0.5rem; font-size: 0.8125rem; line-height: 1.6; color: var(--text-muted); }
+.rd-courses summary { cursor: pointer; color: var(--accent); font-weight: 600; min-height: 32px; display: flex; align-items: center; gap: 0.35rem; }
+.rd-courses summary::after { content: '+'; }
+.rd-courses[open] summary::after { content: '\2212'; }
+.rd-courses dl { margin: 0.25rem 0 0; }
+.rd-courses dt { font-weight: 700; color: var(--text); margin-top: 0.6rem; }
+.rd-courses dd { margin: 0; }
+.rd-post { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1rem; align-items: center; padding: 0.9rem 1rem; text-decoration: none; }
+.rd-post__tag { grid-column: 1; font-size: 0.75rem; font-weight: 600; color: var(--accent); }
+.rd-post__title { grid-column: 1; font-size: 0.9375rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+.rd-post i { grid-column: 2; grid-row: 1 / span 2; color: var(--accent); }
+
+/* Comfortable tap targets on phones */
+@media (max-width: 768px) {
+  .btn--sm { min-height: 36px; }
+  .rd-cv, .rd-status { min-height: 36px; }
+}
