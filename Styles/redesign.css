@@ -650,3 +650,4 @@ html { scroll-behavior: smooth; }
   .btn--sm { min-height: 36px; }
   .rd-cv, .rd-status { min-height: 36px; }
 }
+.rd-more { margin-top: 0.75rem; display: flex; }
