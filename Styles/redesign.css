@@ -651,3 +651,15 @@ html { scroll-behavior: smooth; }
   .rd-cv, .rd-status { min-height: 36px; }
 }
 .rd-more { margin-top: 0.75rem; display: flex; }
+
+/* ---------- ABOUT: reading rhythm and alignment ---------- */
+.rd-about__grid { gap: 4rem; }
+.rd-about__text { gap: 0.875rem; }
+.rd-about__lead { text-wrap: balance; margin-bottom: 0.25rem; }
+.rd-about__text p:not(.rd-about__lead) { line-height: 1.7; text-wrap: pretty; max-width: 60ch; }
+@container (max-width: 520px) {
+  .rd-about__grid { gap: 0.875rem; }
+  .rd-about__visual { margin-bottom: 0.625rem; }
+}
+/* narrow laptop: give the text more width */
+@container (min-width: 521px) and (max-width: 660px) { .rd-about__grid { gap: 2.5rem; grid-template-columns: minmax(0, 1fr) 230px; } }
