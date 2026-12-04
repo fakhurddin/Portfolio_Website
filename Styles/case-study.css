@@ -567,3 +567,5 @@ p { margin: 0; }
 /* ---------- Blog: use the full page width ---------- */
 main.cs-main .cs-article.cs-article > *, main.cs-main .cs-article header > *, main.cs-main .bl-page > *, main.cs-main .bl-page header > * { max-width: none; }
 main.cs-main .bl-search { max-width: none; }
+/* post titles sit on one line on computer screens */
+@media (min-width: 1040px) { main.cs-main .cs-article.cs-article:not(.bl-page) h1 { font-size: 1.875rem; line-height: 1.25; letter-spacing: -0.025em; } }
