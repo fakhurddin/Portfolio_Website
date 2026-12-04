@@ -552,3 +552,9 @@ p { margin: 0; }
   .cs-table td, .cs-table tr:last-child td { border: 0; padding: 0.35rem 0.9rem; font-size: 0.9375rem; }
   .cs-table td::before { content: attr(data-label); display: block; font-size: 0.75rem; font-weight: 700; color: var(--text-muted); }
 }
+
+/* Cursor light (behind content) and smooth page changes */
+.fx-glow { position: fixed; left: -350px; top: -350px; width: 700px; height: 700px; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 400ms ease; background: radial-gradient(closest-side, rgba(96, 165, 250, 0.11), rgba(96, 165, 250, 0.045) 45%, rgba(96, 165, 250, 0)); }
+.fx-glow.is-on { opacity: 1; }
+[data-theme="light"] .fx-glow { background: radial-gradient(closest-side, rgba(37, 99, 235, 0.075), rgba(37, 99, 235, 0.03) 45%, rgba(37, 99, 235, 0)); }
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }

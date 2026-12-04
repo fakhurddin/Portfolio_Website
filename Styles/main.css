@@ -28,15 +28,6 @@
 [data-theme="light"] .border-\[\#3C3330\] { border-color: #E2DDD8; }
 [data-theme="light"] .text-\[\#60A5FA\]   { color: #2563EB; }
 
-[data-theme="light"] body::before {
-  background: radial-gradient(
-    500px circle at var(--cursor-x, -9999px) var(--cursor-y, -9999px),
-    rgba(37, 99, 235, 0.05) 0%,
-    rgba(37, 99, 235, 0.02) 40%,
-    transparent 70%
-  );
-}
-
 /* ==============================
    THEME TOGGLE BUTTON
    ============================== */
@@ -63,24 +54,6 @@
   border-color: var(--accent);
   color: var(--accent);
   transform: scale(1.08);
-}
-
-/* ==============================
-   CURSOR SPOTLIGHT
-   ============================== */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 9999;
-  background: radial-gradient(
-    500px circle at var(--cursor-x, -9999px) var(--cursor-y, -9999px),
-    rgba(96, 165, 250, 0.07) 0%,
-    rgba(96, 165, 250, 0.03) 40%,
-    transparent 70%
-  );
-  transition: background 0.08s ease;
 }
 
 /* ==============================
@@ -601,3 +574,9 @@ img {
     gap: 0.25rem;
   }
 }
+
+/* Cursor light (behind content) and smooth page changes */
+.fx-glow { position: fixed; left: -350px; top: -350px; width: 700px; height: 700px; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 400ms ease; background: radial-gradient(closest-side, rgba(96, 165, 250, 0.11), rgba(96, 165, 250, 0.045) 45%, rgba(96, 165, 250, 0)); }
+.fx-glow.is-on { opacity: 1; }
+[data-theme="light"] .fx-glow { background: radial-gradient(closest-side, rgba(37, 99, 235, 0.075), rgba(37, 99, 235, 0.03) 45%, rgba(37, 99, 235, 0)); }
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
