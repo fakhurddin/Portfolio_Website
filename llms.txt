@@ -1,0 +1,43 @@
+# Fakhurddin J. — Portfolio
+
+> Junior Business Analyst in Karachi and final-semester Computer Science student at FAST-NUCES Karachi. Turns business processes into clear requirements, business rules, SQL data models, and working software.
+
+- Website: https://fakhurddin.github.io/Portfolio_Website/
+- Blog: https://fakhurddin.github.io/Portfolio_Website/blog/
+- RSS Feed: https://fakhurddin.github.io/Portfolio_Website/blog/feed.xml
+- Sitemap: https://fakhurddin.github.io/Portfolio_Website/sitemap.xml
+- GitHub: https://github.com/fakhurddin
+- LinkedIn: https://www.linkedin.com/in/fakhurddin-junejo/
+- Email: fakhurjunejo12@gmail.com
+- CV (PDF): https://fakhurddin.github.io/Portfolio_Website/Files/Fakhurddin-CV.pdf
+- CV (Word): https://fakhurddin.github.io/Portfolio_Website/Files/Fakhurddin-CV.docx
+
+## Products
+
+- [SabKi Sawari](https://fakhurddin.github.io/Portfolio_Website/work/sabki-sawari/): Intercity van seat-booking app for Sindh (Karachi to Hyderabad route), with separate apps for passengers, drivers, and vehicle owners in English and Urdu. Live site: https://sabkisawari.com/
+- [FeedKhata](https://fakhurddin.github.io/Portfolio_Website/work/feed-khata/): Back-office software for feed traders covering stock, sales, payments, approvals, 24 live reports, and demand forecasts. In daily use since October 2026, saving staff 19-23 hours a week.
+- [ZarLogic](https://fakhurddin.github.io/Portfolio_Website/work/zarlogic/): Bilingual (English and Sindhi) farm-management system with a 28-table PostgreSQL schema covering field allocation, crop seasons, inventory movements, expense splits, and labour settlements. Sample SRS (PDF): https://fakhurddin.github.io/Portfolio_Website/Files/ZarLogic-Sample-SRS.pdf
+
+## Data Projects
+
+- [Customer Churn Predictor](https://fakhurddin.github.io/Portfolio_Website/work/churn-predictor/): Machine-learning app (Python, Pandas, scikit-learn, Streamlit) trained on IBM Telco sample data (7,032 records) that catches ~81% of leavers at a 27% threshold and explains each flag. Live demo: https://fakhurddin-churn-predictor.streamlit.app/ | Code: https://github.com/fakhurddin/Telco_Churn_Prediction
+- [Investment Portfolio Tracker](https://fakhurddin.github.io/Portfolio_Website/work/portfolio-tracker/): Portfolio dashboard (Python, Pandas, NumPy, Plotly, Streamlit, pytest) comparing portfolio performance with benchmarks, explaining risk in plain language, and cross-checking live prices across up to four sources. Live demo: https://fakhurddin-portfolio-tracker.streamlit.app/ | Code: https://github.com/fakhurddin/Investment_Portfolio_Tracker
+
+## Core Skills
+
+- Business Analysis: Requirements Analysis, Business Rules, Process & Workflow Mapping, SRS & SDS, Technical & Business Writing
+- Databases & Data: SQL & PostgreSQL, Database Design, Python & Pandas, scikit-learn, Probability & Statistics
+- Software Engineering: Software Design & Analysis, Software Testing, Software Project Management, Data Structures & Algorithms, OOP, C++
+- Tools: Claude Code, GitHub, Supabase, Streamlit
+
+## Blog Posts
+
+- [SRS document example: a farm management system](https://fakhurddin.github.io/Portfolio_Website/blog/srs-document-example/)
+- [Business rules vs functional requirements, with examples](https://fakhurddin.github.io/Portfolio_Website/blog/rules-vs-requirements/)
+- [Writing business rules for a feed-trading system](https://fakhurddin.github.io/Portfolio_Website/blog/writing-business-rules/)
+- [Database design for farm management: tables and 3NF](https://fakhurddin.github.io/Portfolio_Website/blog/farm-management-database-design/)
+- [Browser testing a back-office app: what to check first](https://fakhurddin.github.io/Portfolio_Website/blog/browser-testing-back-office-app/)
+- [From paper khata to database design](https://fakhurddin.github.io/Portfolio_Website/blog/paper-khata-to-database/)
+- [Why my churn model flags customers at 27%](https://fakhurddin.github.io/Portfolio_Website/blog/churn-model-threshold/)
+- [Demand forecasting for a small feed business](https://fakhurddin.github.io/Portfolio_Website/blog/demand-forecasting-small-business/)
+- [Stopping two people from taking the same seat](https://fakhurddin.github.io/Portfolio_Website/blog/stopping-double-bookings/)

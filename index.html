@@ -24,43 +24,186 @@
     <link rel="icon" type="image/png" sizes="192x192" href="Images/icons/icon-192.png?v=20261204b">
     <link rel="apple-touch-icon" href="Images/icons/apple-touch-icon.png?v=20261204b">
     <meta name="theme-color" content="#1C1917">
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Fakhurddin J." />
     <link rel="alternate" type="application/rss+xml" title="Fakhurddin J. blog" href="https://fakhurddin.github.io/Portfolio_Website/blog/feed.xml" />
     <link rel="canonical" href="https://fakhurddin.github.io/Portfolio_Website/" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": "https://fakhurddin.github.io/Portfolio_Website/",
-  "mainEntity": {
-    "@type": "Person",
-    "name": "Fakhurddin J.",
-    "alternateName": "Fakhurddin Junejo",
-    "jobTitle": "Junior Business Analyst",
-    "description": "Junior Business Analyst and final-semester Computer Science student at FAST-NUCES Karachi. Built FeedKhata, a feed-trading system in daily use.",
-    "url": "https://fakhurddin.github.io/Portfolio_Website/",
-    "image": "https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg",
-    "email": "mailto:fakhurjunejo12@gmail.com",
-    "knowsAbout": [
-      "Business analysis",
-      "Requirements analysis",
-      "Database design",
-      "SQL",
-      "Software testing",
-      "Data science",
-      "Software project management",
-      "Requirements gathering",
-      "Business rules",
-      "Process mapping"
-    ],
-    "sameAs": [
-      "https://github.com/fakhurddin",
-      "https://www.linkedin.com/in/fakhurddin-junejo/"
-    ],
-    "affiliation": {
-      "@type": "CollegeOrUniversity",
-      "name": "FAST-NUCES Karachi"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://fakhurddin.github.io/Portfolio_Website/#website",
+      "name": "Fakhurddin J.",
+      "url": "https://fakhurddin.github.io/Portfolio_Website/",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://fakhurddin.github.io/Portfolio_Website/#profilepage",
+      "url": "https://fakhurddin.github.io/Portfolio_Website/",
+      "isPartOf": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#website" },
+      "mainEntity": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://fakhurddin.github.io/Portfolio_Website/#person",
+      "name": "Fakhurddin J.",
+      "alternateName": "Fakhurddin Junejo",
+      "jobTitle": "Junior Business Analyst",
+      "description": "Junior Business Analyst in Karachi and final-semester Computer Science student at FAST-NUCES Karachi. Built FeedKhata, a feed-trading system in daily use that saves staff 19-23 hours a week.",
+      "url": "https://fakhurddin.github.io/Portfolio_Website/",
+      "image": "https://fakhurddin.github.io/Portfolio_Website/Images/og-card.jpg",
+      "email": "mailto:fakhurjunejo12@gmail.com",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Karachi, Pakistan"
+      },
+      "knowsAbout": [
+        "Business analysis",
+        "Requirements analysis",
+        "Business rules",
+        "SRS and SDS documentation",
+        "Database design",
+        "SQL and PostgreSQL",
+        "Software testing",
+        "Data science",
+        "Software project management",
+        "Process and workflow mapping"
+      ],
+      "sameAs": [
+        "https://github.com/fakhurddin",
+        "https://www.linkedin.com/in/fakhurddin-junejo/"
+      ],
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "FAST-NUCES Karachi"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "Bachelor of Science in Computer Science",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "FAST-NUCES Karachi"
+        }
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://fakhurddin.github.io/Portfolio_Website/#work-list",
+      "name": "Products and Data Projects by Fakhurddin J.",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "SabKi Sawari",
+            "applicationCategory": "TravelApplication",
+            "operatingSystem": "Android, Web",
+            "description": "Intercity van seat booking for Sindh, with separate apps for passengers, drivers and vehicle owners in English and Urdu.",
+            "url": "https://fakhurddin.github.io/Portfolio_Website/work/sabki-sawari/",
+            "sameAs": "https://sabkisawari.com/",
+            "author": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "FeedKhata",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Back-office software for feed traders covering stock, sales, payments, approvals, 24 live reports and demand forecasts. In daily use, saving staff 19-23 hours a week.",
+            "url": "https://fakhurddin.github.io/Portfolio_Website/work/feed-khata/",
+            "author": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "ZarLogic",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Bilingual (English and Sindhi) farm-management system with a 28-table PostgreSQL schema for field allocation, crop seasons and labour settlements.",
+            "url": "https://fakhurddin.github.io/Portfolio_Website/work/zarlogic/",
+            "author": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Customer Churn Predictor",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Machine-learning app that flags telecom customers likely to leave, catches about 8 in 10 leavers, explains each prediction and scores whole customer lists.",
+            "url": "https://fakhurddin.github.io/Portfolio_Website/work/churn-predictor/",
+            "sameAs": [
+              "https://fakhurddin-churn-predictor.streamlit.app/",
+              "https://github.com/fakhurddin/Telco_Churn_Prediction"
+            ],
+            "author": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Investment Portfolio Tracker",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Web",
+            "description": "Dashboard comparing portfolio performance with the market, explaining risk in plain words and cross-checking live prices across up to four sources.",
+            "url": "https://fakhurddin.github.io/Portfolio_Website/work/portfolio-tracker/",
+            "sameAs": [
+              "https://fakhurddin-portfolio-tracker.streamlit.app/",
+              "https://github.com/fakhurddin/Investment_Portfolio_Tracker"
+            ],
+            "author": { "@id": "https://fakhurddin.github.io/Portfolio_Website/#person" }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://fakhurddin.github.io/Portfolio_Website/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Fakhurddin J.?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fakhurddin J. (Fakhurddin Junejo) is a Junior Business Analyst in Karachi and a final-semester BS Computer Science student at FAST-NUCES Karachi (2022-2026) who turns business processes into clear requirements, business rules, SQL data models and working software."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What products and data projects has Fakhurddin J. built?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "His products are FeedKhata (feed-trading back-office software in daily use saving 19-23 hours a week), SabKi Sawari (intercity van seat-booking platform for Sindh), and ZarLogic (bilingual English and Sindhi farm-management system). His data projects are Customer Churn Predictor and Investment Portfolio Tracker, both with public GitHub code and live Streamlit demos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What tools and skills does Fakhurddin J. work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "He specializes in requirements analysis, business rules, SRS/SDS documentation, workflow mapping, SQL & PostgreSQL database design, software testing, Python & Pandas, scikit-learn, Streamlit, Supabase, GitHub, and AI-assisted development."
+          }
+        }
+      ]
     }
-  }
+  ]
 }
     </script>
 
