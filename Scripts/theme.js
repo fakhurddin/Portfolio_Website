@@ -1,4 +1,7 @@
 (function () {
+  if ((location.protocol === 'http:' || location.protocol === 'https:') && /\/index\.html$/.test(location.pathname)) {
+    history.replaceState(null, '', location.pathname.replace(/index\.html$/, '') + location.search + location.hash);
+  }
   var html  = document.documentElement;
   var btn   = document.getElementById('themeToggle');
   var icon  = document.getElementById('themeIcon');
